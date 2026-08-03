@@ -20,7 +20,7 @@ Custom implementation of the `string.h` library in C, including advanced formatt
 * **Code Coverage:** Minimum **80%** per function, monitored via `gcov`.
 * **Stability:** Strict adherence to standard library logic for memory and emergency situations.
 
-
+ 
 ## Supported Format Modifiers (sprintf/sscanf)
 
 * **Specifiers:** `c`, `d`, `i`, `e`, `E`, `f`, `g`, `G`, `o`, `s`, `u`, `x`, `X`, `p`, `%`, `n`.
